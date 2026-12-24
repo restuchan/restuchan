@@ -87,5 +87,5 @@ I build across web, backend, mobile and systems programming, and I like understa
 ## Contribution Skyline
 
 <p align="center">
-      <img src="./profile-3d-contrib/profile-green.svg" alt="Restu Chandra's 3D GitHub contribution skyline" />
+        <img src="./profile-3d-contrib/contribution-buildings-dark.svg" alt="Restu Chandra's animated dark GitHub commit contribution skyline" />
 </p>
