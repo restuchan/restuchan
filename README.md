@@ -87,5 +87,5 @@ I build across web, backend, mobile and systems programming, and I like understa
 ## Contribution Skyline
 
 <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=restuchan&theme=tokyonight" alt="Restu Chandra's GitHub contribution skyline" />
+      <img src="./profile-3d-contrib/profile-green.svg" alt="Restu Chandra's 3D GitHub contribution skyline" />
 </p>
