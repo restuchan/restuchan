@@ -80,3 +80,12 @@ I build across web, backend, mobile and systems programming, and I like understa
 <p align="center">
   <sub>Learning continuously. Building thoughtfully. Exploring beyond boundaries.</sub>
 </p>
+
+
+---
+
+## Contribution Skyline
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=restuchan&theme=tokyo-night&hide_border=true&area=true" alt="Restu Chandra's GitHub contribution skyline" />
+</p>
