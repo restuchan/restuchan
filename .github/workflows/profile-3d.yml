@@ -1,4 +1,4 @@
-name: GitHub Profile 3D Contribution Skyline
+name: Animated Contribution Skyline
 
 on:
   schedule:
@@ -14,19 +14,21 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+      - name: Download dark animated 3D contribution graph
+        run: |
+          mkdir -p profile-3d-contrib
+          curl --fail --location --silent --show-error --retry 3 --retry-delay 5 \
+            'https://ssr-contributions-svg.vercel.app/_/restuchan?chart=3dbar&weeks=50&dark=true&theme=green&animation=wave&gap=0.9&scale=2.4&light=20&gradient=true&format=svg' \
+            --output profile-3d-contrib/contribution-buildings-dark.svg
 
-      - name: Commit generated 3D profiles
+      - name: Commit generated graph
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A profile-3d-contrib/
+          git add profile-3d-contrib/contribution-buildings-dark.svg
           if git diff --cached --quiet; then
-            echo "No generated image changes."
+            echo "No graph changes."
           else
-            git commit -m "Update 3D contribution skyline"
+            git commit -m "Update animated contribution skyline"
             git push
           fi
